@@ -1,0 +1,1 @@
+Ce projet consiste à développer une application mobile hybride permettant de gérer les informations des étudiants à partir d’une base de données distante MySQL.
